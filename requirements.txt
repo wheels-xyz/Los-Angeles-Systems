@@ -1,0 +1,11 @@
+discord.py>=2.6
+aiohttp
+motor
+python-dotenv
+certifi
+cogwatch
+python-dateutil
+psutil
+requests
+ro.py
+jishaku

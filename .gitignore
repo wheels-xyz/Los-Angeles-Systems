@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+env/
+.DS_Store
+*.log
+panel_state.json
+ticket_counter.json
+ai_knowledge.json
